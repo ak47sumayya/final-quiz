@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-analytics.js"></script>
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Quiz Application</h1>
+    <div id="timer">Time Left: 02:00</div>
+    <div id="question-container"></div>
+    <button id="nextBtn">Next</button>
+    <button id="submitBtn" style="display:none;">Submit</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
